@@ -1,0 +1,19 @@
+# From observations to decisions
+
+An observation describes something that was measured. An opportunity names something someone might do about it. Keeping these separate allows the engine to receive a traffic count without inventing a reason to edit a page.
+
+## Reading the result
+
+| Outcome | What the reviewer should do |
+| --- | --- |
+| `approval-required` | Inspect the proposal and its cited evidence. Decide whether to proceed separately. |
+| `clean-no-op` | Leave the site alone. No eligible change was selected. |
+| `blocked` | Review the recorded reason before trying again. |
+
+## Where the input comes from
+
+The [connector example](https://github.com/NavidBroumandfar/evidence-loop-visibility-engine/blob/main/examples/connector-envelope.json) records a site, measurement window, collection time and a synthetic count. Normalisation takes an explicit UTC cutoff and produces a common document for the engine. Normalisation alone creates no opportunity.
+
+The [optional Vercel connector](https://github.com/NavidBroumandfar/evidence-loop-vercel-web-analytics-connector) is a separate project. The core runs offline, making it possible to review the same evidence twice without fetching a changing traffic report.
+
+[Overview](https://github.com/NavidBroumandfar/evidence-loop-visibility-engine/wiki) · [Worked example](https://github.com/NavidBroumandfar/evidence-loop-visibility-engine/wiki/Walkthrough)
