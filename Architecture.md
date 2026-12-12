@@ -2,6 +2,11 @@
 
 An observation describes something that was measured. An opportunity names something someone might do about it. Keeping these separate allows the engine to receive a traffic count without inventing a reason to edit a page.
 
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/evidence-loop-visibility-engine/192b71c47eb07bb93efddca2aaf466d2cac70708/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/evidence-loop-visibility-engine/192b71c47eb07bb93efddca2aaf466d2cac70708/docs/visuals/workflow.svg" alt="The engine records a proposed change, a decision to do nothing or a blocked proposal. It never edits the site.">
+</picture>
+
 ## Reading the result
 
 | Outcome | What the reviewer should do |
